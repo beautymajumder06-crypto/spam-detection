@@ -1,0 +1,319 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<div class="contact-hero text-center py-5 mb-5 rounded-4 shadow-lg position-relative overflow-hidden">
+  <div class="position-relative z-1">
+    <div class="mb-3">
+      <i class="bi bi-chat-dots-fill display-3 text-accent animate-pulse"></i>
+    </div>
+    <h1 class="display-4 fw-bold text-white mb-3">Get in Touch</h1>
+    <p class="lead text-light mx-auto" style="max-width: 600px;">
+      Have questions about our AI-powered spam detection? We're here to help secure your digital communications.
+    </p>
+  </div>
+</div>
+
+<div class="container my-5">
+  <div class="row g-5 align-items-start">
+    
+    <!-- Contact Form Section -->
+    <div class="col-lg-7">
+      <div class="card border-0 shadow-lg rounded-4 overflow-hidden">
+        <div class="card-header bg-gradient-primary text-white py-4 border-0">
+          <h4 class="mb-0 fw-bold">
+            <i class="bi bi-envelope-fill me-2"></i>Send Us a Message
+          </h4>
+        </div>
+        <div class="card-body p-4 p-md-5">
+          <form id="contactForm">
+            
+            <!-- Name Field -->
+            <div class="mb-4">
+              <label for="name" class="form-label fw-semibold text-dark">
+                <i class="bi bi-person-fill text-primary me-2"></i>Full Name
+              </label>
+              <input 
+                type="text" 
+                id="name" 
+                class="form-control form-control-lg rounded-3 shadow-sm border-2" 
+                placeholder="John Doe" 
+                required>
+            </div>
+
+            <!-- Email Field -->
+            <div class="mb-4">
+              <label for="email" class="form-label fw-semibold text-dark">
+                <i class="bi bi-envelope-fill text-primary me-2"></i>Email Address
+              </label>
+              <input 
+                type="email" 
+                id="email" 
+                class="form-control form-control-lg rounded-3 shadow-sm border-2" 
+                placeholder="john@example.com" 
+                required>
+            </div>
+
+            <!-- Subject Field -->
+            <div class="mb-4">
+              <label for="subject" class="form-label fw-semibold text-dark">
+                <i class="bi bi-tag-fill text-primary me-2"></i>Subject
+              </label>
+              <input 
+                type="text" 
+                id="subject" 
+                class="form-control form-control-lg rounded-3 shadow-sm border-2" 
+                placeholder="How can we help you?" 
+                required>
+            </div>
+
+            <!-- Message Field -->
+            <div class="mb-4">
+              <label for="message" class="form-label fw-semibold text-dark">
+                <i class="bi bi-chat-left-text-fill text-primary me-2"></i>Your Message
+              </label>
+              <textarea 
+                id="message" 
+                class="form-control form-control-lg rounded-3 shadow-sm border-2" 
+                rows="5" 
+                placeholder="Tell us more about your inquiry..." 
+                required></textarea>
+            </div>
+
+            <!-- Submit Button -->
+            <div class="d-grid">
+              <button 
+                type="submit" 
+                class="btn btn-primary btn-lg fw-bold rounded-3 shadow-lg hover-lift-2">
+                <i class="bi bi-send-fill me-2"></i>Send Message
+              </button>
+            </div>
+          </form>
+
+          <!-- Success Message -->
+          <div id="successMessage" class="alert alert-success mt-4 rounded-3 shadow-sm d-none border-0">
+            <div class="d-flex align-items-center">
+              <i class="bi bi-check-circle-fill fs-3 me-3"></i>
+              <div>
+                <h6 class="mb-1 fw-bold">Message Sent Successfully!</h6>
+                <p class="mb-0 small">We'll get back to you within 24 hours.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Contact Info Sidebar -->
+    <div class="col-lg-5">
+      <div class="contact-info-wrapper">
+        
+        <!-- Quick Contact Cards -->
+        <div class="card border-0 shadow-sm rounded-4 mb-4 hover-lift">
+          <div class="card-body p-4">
+            <div class="d-flex align-items-start">
+              <div class="flex-shrink-0 me-3">
+                <div class="icon-box bg-primary bg-opacity-10 rounded-circle d-flex align-items-center justify-content-center" style="width: 55px; height: 55px;">
+                  <i class="bi bi-envelope-fill fs-4 text-primary"></i>
+                </div>
+              </div>
+              <div class="flex-grow-1">
+                <h6 class="fw-bold text-dark mb-2">Email Support</h6>
+                <p class="text-secondary mb-1 small">support@guardianai.com</p>
+                <p class="text-muted small mb-0">24/7 Support Available</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card border-0 shadow-sm rounded-4 mb-4 hover-lift">
+          <div class="card-body p-4">
+            <div class="d-flex align-items-start">
+              <div class="flex-shrink-0 me-3">
+                <div class="icon-box bg-success bg-opacity-10 rounded-circle d-flex align-items-center justify-content-center" style="width: 55px; height: 55px;">
+                  <i class="bi bi-telephone-fill fs-4 text-success"></i>
+                </div>
+              </div>
+              <div class="flex-grow-1">
+                <h6 class="fw-bold text-dark mb-2">Phone Support</h6>
+                <p class="text-secondary mb-1 small">+91 98765 43210</p>
+                <p class="text-muted small mb-0">Mon-Fri, 9AM-6PM IST</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card border-0 shadow-sm rounded-4 mb-4 hover-lift">
+          <div class="card-body p-4">
+            <div class="d-flex align-items-start">
+              <div class="flex-shrink-0 me-3">
+                <div class="icon-box bg-info bg-opacity-10 rounded-circle d-flex align-items-center justify-content-center" style="width: 55px; height: 55px;">
+                  <i class="bi bi-geo-alt-fill fs-4 text-info"></i>
+                </div>
+              </div>
+              <div class="flex-grow-1">
+                <h6 class="fw-bold text-dark mb-2">Our Location</h6>
+                <p class="text-secondary mb-1 small">Kolkata, West Bengal</p>
+                <p class="text-muted small mb-0">India</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ Quick Links -->
+        <div class="card border-0 shadow-lg rounded-4 bg-gradient-primary text-white">
+          <div class="card-body p-4">
+            <h5 class="fw-bold mb-3">
+              <i class="bi bi-question-circle-fill me-2"></i>Need Quick Answers?
+            </h5>
+            <p class="small mb-3">Check out our common questions about spam detection and AI security.</p>
+            <a href="{{ url_for('aboutus') }}" class="btn btn-light btn-sm fw-bold rounded-pill">
+              <i class="bi bi-arrow-right-circle me-2"></i>Visit About Page
+            </a>
+          </div>
+        </div>
+
+        <!-- Response Time Notice -->
+        <div class="alert alert-light border-2 border-primary rounded-4 mt-4 shadow-sm">
+          <div class="d-flex align-items-center">
+            <i class="bi bi-clock-fill text-primary fs-4 me-3"></i>
+            <div>
+              <h6 class="mb-1 fw-bold text-dark">Average Response Time</h6>
+              <p class="mb-0 small text-secondary">We typically respond within <strong>24 hours</strong> during business days.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</div>
+
+<style>
+/* Contact Hero Section */
+.contact-hero {
+  background: linear-gradient(135deg, #a981f4 0%, #320c84 100%);
+  color: white;
+  border: none;
+  box-shadow: 0 12px 40px rgba(0,0,0,0.3);
+}
+
+
+/* Enhanced Form Styling */
+.form-control:focus {
+  border-color: var(--bs-primary);
+  box-shadow: 0 0 0 0.25rem rgba(0, 188, 212, 0.15);
+}
+
+.form-control {
+  transition: all 0.3s ease;
+}
+
+.form-control:hover {
+  border-color: var(--bs-primary);
+}
+
+/* Icon Box Styling */
+.icon-box {
+  transition: all 0.3s ease;
+}
+
+.card:hover .icon-box {
+  transform: scale(1.1);
+}
+
+/* Pulse Animation for Hero Icon */
+.animate-pulse {
+  animation: pulse 2s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.05);
+    opacity: 0.8;
+  }
+}
+
+/* Card Header Gradient */
+.bg-gradient-primary {
+  background: linear-gradient(135deg, #538be4 0%, #2d37eb 100%);
+}
+
+/* Enhanced Alert Success */
+.alert-success {
+  background: linear-gradient(135deg, #4caf50 0%, #43a047 100%);
+  color: white;
+  border: none;
+}
+
+/* Responsive adjustments */
+@media (max-width: 991px) {
+  .contact-info-wrapper {
+    margin-top: 2rem;
+  }
+}
+</style>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const form = document.getElementById('contactForm');
+  const successMessage = document.getElementById('successMessage');
+
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+
+    // Get form values
+    const name = document.getElementById('name').value.trim();
+    const email = document.getElementById('email').value.trim();
+    const subject = document.getElementById('subject').value.trim();
+    const message = document.getElementById('message').value.trim();
+
+    // Validate all fields
+    if (name && email && subject && message) {
+      // Email validation
+      const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+      if (!emailRegex.test(email)) {
+        alert('Please enter a valid email address.');
+        return;
+      }
+
+      // Show success message with smooth animation
+      successMessage.classList.remove('d-none');
+      successMessage.scrollIntoView({ behavior: 'smooth', block: 'center' });
+
+      // Reset form
+      form.reset();
+
+      // Hide success message after 5 seconds
+      setTimeout(() => {
+        successMessage.classList.add('d-none');
+      }, 5000);
+
+    } else {
+      alert('Please fill in all required fields before submitting.');
+    }
+  });
+
+  // Add input validation feedback
+  const inputs = form.querySelectorAll('input, textarea');
+  inputs.forEach(input => {
+    input.addEventListener('blur', () => {
+      if (input.value.trim() === '') {
+        input.classList.add('border-danger');
+      } else {
+        input.classList.remove('border-danger');
+        input.classList.add('border-success');
+      }
+    });
+
+    input.addEventListener('focus', () => {
+      input.classList.remove('border-danger', 'border-success');
+    });
+  });
+});
+</script>
+
+{% endblock %}

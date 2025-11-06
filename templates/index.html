@@ -1,0 +1,348 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<div class="hero-section text-center py-5 mb-5 rounded-4 shadow-lg position-relative overflow-hidden" 
+     style="
+       /* Deep, dramatic linear gradient for the Hero */
+       background: var(--hero-gradient); 
+       color: white;
+       border: none;
+       box-shadow: 0 12px 40px rgba(0,0,0,0.5);
+     ">
+  <div class="position-relative z-1 py-5">
+    <div class="mb-4">
+      <i class="bi bi-robot display-1 text-accent animate-shine"></i> 
+    </div>
+    <h1 class="display-2 fw-bolder text-white mb-3 text-uppercase letter-spacing-2">Detectify</h1>
+    <p class="lead text-light mx-auto mb-5 fw-light" style="max-width: 800px; font-size: 1.3rem;">
+      **Your Intelligent Shield Against Digital Deception.** Instantly verify messages with our state-of-the-art Natural Language Processing (NLP) model.
+    </p>
+    <div class="d-flex gap-3 justify-content-center flex-wrap">
+      <a href="{{ url_for('form') }}" class="btn btn-primary btn-xl px-5 shadow-lg fw-bold text-uppercase hover-lift-2">
+        <i class="bi bi-fingerprint me-2"></i>Analyze Text Now
+      </a>
+      <a href="{{ url_for('aboutus') }}" class="btn btn-outline-light btn-xl px-5 fw-bold text-uppercase hover-lift-2">
+        <i class="bi bi-info-circle me-2"></i>How It Works
+      </a>
+    </div>
+  </div>
+</div>
+
+<div class="container my-5">
+    <h2 class="text-center fw-bold mb-5 display-6 text-dark">Data-Driven Trust</h2>
+    <div class="row text-center g-4">
+      <div class="col-md-3 col-sm-6">
+        <div class="stat-card p-4 rounded-4 h-100 gradient-primary text-white hover-lift">
+          <i class="bi bi-check-circle-fill display-5 mb-3"></i>
+          <h3 class="fw-bolder mb-1 counter" data-target="99.9">99.9%</h3>
+          <p class="mb-0 fw-medium">Precision Score</p>
+        </div>
+      </div>
+      <div class="col-md-3 col-sm-6">
+        <div class="stat-card p-4 rounded-4 h-100 gradient-success text-white hover-lift">
+          <i class="bi bi-arrow-clockwise display-5 mb-3"></i>
+          <h3 class="fw-bolder mb-1 counter" data-target="1.5M">1.5M+</h3>
+          <p class="mb-0 fw-medium">Messages Analyzed</p>
+        </div>
+      </div>
+      <div class="col-md-3 col-sm-6">
+        <div class="stat-card p-4 rounded-4 h-100 gradient-warning text-dark hover-lift">
+          <i class="bi bi-clock-history display-5 mb-3"></i>
+          <h3 class="fw-bolder mb-1 counter" data-target="0.5">&lt;0.5s</h3>
+          <p class="mb-0 fw-medium">Real-time Response</p>
+        </div>
+      </div>
+      <div class="col-md-3 col-sm-6">
+        <div class="stat-card p-4 rounded-4 h-100 gradient-info text-white hover-lift">
+          <i class="bi bi-server display-5 mb-3"></i>
+          <h3 class="fw-bolder mb-1 counter" data-target="0">No Store</h3>
+          <p class="mb-0 fw-medium">Zero Data Logging</p>
+        </div>
+      </div>
+    </div>
+</div>
+
+<div class="container my-5 py-4">
+  <h2 class="text-center fw-bold mb-5 display-6 text-dark">Intelligence You Can Trust</h2>
+  <div class="row g-5 mt-3">
+    {% for color, icon, title, desc in [
+      ('primary', 'bi-shield-lock-fill', 'Advanced NLP Engine', 'We leverage state-of-the-art transformers to understand context, not just keywords, catching even the newest, sophisticated phishing tactics.'),
+      ('success', 'bi-recycle', 'Adaptive Learning Loop', 'Our model is continuously retrained on global threat intelligence, ensuring it stays ahead of evolving spam and scam patterns in real-time.'),
+      ('warning', 'bi-lightning-charge-fill', 'Instant Verification API', 'Designed for speed, our service provides sub-second analysis, allowing for seamless integration into applications or immediate on-the-spot checking.'),
+      ('info', 'bi-columns-gap', 'Cross-Channel Integrity', 'Equally effective for SMS, email, chat apps, and social media. The technology focuses on linguistic markers universal to all text-based deception.')
+    ] %}
+    <div class="col-lg-6">
+      <div class="d-flex align-items-start feature-item p-4 rounded-4 shadow-sm hover-lift border border-2 border-{{ color }}">
+        <div class="flex-shrink-0 me-4">
+          <div class="feature-icon bg-{{ color }} bg-opacity-25 rounded-circle d-flex align-items-center justify-content-center" style="width: 65px; height: 65px;">
+            <i class="bi {{ icon }} fs-3 text-{{ color }}"></i>
+          </div>
+        </div>
+        <div class="flex-grow-1">
+          <h5 class="fw-bold text-dark mb-2 mt-1">{{ title }}</h5>
+          <p class="text-secondary mb-0">{{ desc }}</p>
+        </div>
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+</div>
+
+<div class="how-it-works py-5 px-4 rounded-4 my-5 bg-light-section">
+  <h2 class="text-center fw-bold mb-5 text-dark display-6">3 Simple Steps to Clarity</h2>
+  <div class="row g-4 text-center">
+    {% for num, title, text in [
+      ('1', 'Input Message', 'Paste or type the suspicious message into our secure text analyzer form.'),
+      ('2', 'AI Process', 'Our Guardian AI model runs a deep contextual and pattern-based analysis in milliseconds.'),
+      ('3', 'Verdict Display', 'Instantly receive a clear, actionable verdict: **SAFE** or **HIGH RISK**.')
+    ] %}
+    <div class="col-md-4">
+      <div class="process-step position-relative">
+        <div class="step-icon-bg gradient-primary rounded-circle mx-auto mb-3 d-flex align-items-center justify-content-center text-white shadow-lg" style="width: 100px; height: 100px; border: 4px solid var(--bs-light-card);">
+             <span class="fw-bolder display-4">{{ num }}</span>
+        </div>
+        <h5 class="fw-bold text-dark mb-2 mt-3">{{ title }}</h5>
+        <p class="text-muted px-3">{{ text }}</p>
+        {% if not loop.last %}
+        <div class="step-connector d-none d-md-block bg-primary"></div>
+        {% endif %}
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+</div>
+
+<div class="container mb-5">
+  <h2 class="text-center fw-bold mb-4 display-6 text-dark">Threats We Neutralize</h2>
+  <div class="row g-3 mt-3">
+    {% for color, icon, title, text in [
+      ('danger', 'bi-credit-card-2-front-fill', 'Financial Scams', 'Fake lottery wins, tax refunds, investment schemes'),
+      ('warning', 'bi-person-fill-lock', 'Phishing Attempts', 'Fake login requests, account verification scams'),
+      ('primary', 'bi-bag-fill', 'Product Promotions', 'Unsolicited sales, miracle products, weight loss'),
+      ('success', 'bi-gift-fill', 'Prize Notifications', 'Fake giveaways, contests, and reward claims')
+    ] %}
+    <div class="col-md-6 col-lg-3">
+      <div class="spam-type-card text-center p-4 rounded-3 h-100 bg-white border border-{{ color }} border-2 hover-lift">
+        <i class="bi {{ icon }} display-5 text-{{ color }} mb-2"></i>
+        <h6 class="fw-bold text-dark">{{ title }}</h6>
+        <p class="small text-secondary mb-0">{{ text }}</p>
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+</div>
+
+<!-- Our Mission Section -->
+<div class="our-mission-section py-5 my-5 rounded-4 bg-white shadow-sm">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-6">
+        <img src="https://media.licdn.com/dms/image/v2/D5612AQGGEjKrdmlvJA/article-cover_image-shrink_600_2000/article-cover_image-shrink_600_2000/0/1738924612312?e=2147483647&v=beta&t=2D_413VAAZBBnzAajh2CTmHWZt0hVmG26evgMMFf-Wc" 
+             alt="Our Mission Illustration" 
+             class="img-fluid rounded-4 shadow-lg">
+      </div>
+      <div class="col-lg-6">
+        <h2 class="fw-bold mb-4 text-dark display-6">Our Mission</h2>
+        <p class="text-muted fs-5">
+          At <span class="fw-bold text-primary">Detectify</span>, our mission is to make the internet a safer and more transparent place. 
+          We use advanced <span class="text-accent fw-semibold">AI-driven spam detection</span> and 
+          <span class="text-success fw-semibold">Natural Language Processing</span> to empower users to identify deceptive or harmful messages instantly.
+        </p>
+        <p class="text-muted fs-5 mb-4">
+          Our goal is to bridge the gap between technology and trust—helping individuals, businesses, and organizations 
+          communicate with confidence and protect their digital identities from evolving threats.
+        </p>
+        <a href="{{ url_for('aboutus') }}" class="btn btn-primary px-4 py-2 fw-bold hover-lift-2">
+          <i class="bi bi-arrow-right-circle me-2"></i>Learn More
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- What Our Users Say Section -->
+<div class="testimonials-section py-5 my-5 bg-light-section rounded-4">
+  <div class="container">
+    <h2 class="text-center fw-bold mb-5 display-6 text-dark">What Our Users Say</h2>
+    <div class="row g-4">
+      {% for color, name, role, feedback in [
+        ('primary', 'Aditi Sharma', 'Cybersecurity Student', 'Detectify has completely changed how I verify suspicious messages. The accuracy is spot on and the interface feels very professional.'),
+        ('success', 'Rohan Das', 'Digital Marketer', 'This tool is incredibly reliable! It helped my team filter out scam promotional emails before they reached our clients.'),
+        ('warning', 'Priya Mehta', 'Freelance Developer', 'I love how fast and intelligent this system is. The design, performance, and insights make it my go-to spam checker.'),
+        ('info', 'Kunal Verma', 'Content Creator', 'Detectify gives me peace of mind when handling brand emails. The instant analysis saves so much time!')
+      ] %}
+      <div class="col-md-6 col-lg-3">
+        <div class="card shadow-lg border-0 rounded-4 h-100 hover-lift">
+          <div class="card-body text-center p-4">
+            <div class="avatar mx-auto mb-3 bg-{{ color }} bg-opacity-25 rounded-circle d-flex align-items-center justify-content-center" 
+                 style="width:80px; height:80px;">
+              <i class="bi bi-person-circle fs-1 text-{{ color }}"></i>
+            </div>
+            <p class="card-text text-muted fst-italic">“{{ feedback }}”</p>
+            <h6 class="fw-bold text-dark mt-3 mb-0">{{ name }}</h6>
+            <small class="text-{{ color }}">{{ role }}</small>
+          </div>
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</div>
+
+
+<div class="cta-section text-center py-5 px-4 rounded-4 my-5" style="background: var(--cta-gradient);">
+  <h2 class="fw-bolder mb-3 display-5 text-white">Secure Your Digital Life Today.</h2>
+  <p class="text-light mb-5 lead fw-light">Don't risk your privacy or finances. Use the definitive tool for digital safety.</p>
+  <a href="{{ url_for('form') }}" class="btn btn-dark btn-xl px-5 shadow-lg fw-bolder text-uppercase hover-lift-2">
+    <i class="bi bi-arrow-right-circle-fill me-2"></i>Start Analysis
+  </a>
+</div>
+
+
+<style>
+/* Global Modern Reset */
+:root {
+    /* Updated Palette with focus on Cyan/Tech Blue */
+    --bs-primary: #00bcd4;     /* Tech Cyan */
+    --bs-accent: #ff9800;      /* Bright Orange */
+    --bs-success: #4caf50;     /* Vivid Green */
+    --bs-warning: #ffeb3b;     /* Bright Yellow */
+    --bs-info: #2196f3;        /* Standard Blue */
+    --bs-danger: #f44336;      /* Red */
+    --bs-dark: #263238;        /* Deep Slate Gray */
+    --bs-light-card: #ffffff;
+    --bs-text-color: #37474f;  /* Dark text */
+
+    /* Linear Gradient Definitions */
+    --hero-gradient: linear-gradient(135deg, var(--bs-dark) 0%, #1e3a51 50%, #0d1b26 100%);
+    --cta-gradient: linear-gradient(135deg, var(--bs-primary) 0%, #0097a7 100%);
+}
+
+body {
+    font-family: "Inter", sans-serif;
+    color: var(--bs-text-color);
+    background-color: #fcfcfc;
+    line-height: 1.6;
+}
+
+/* Custom Utilities */
+.letter-spacing-2 { letter-spacing: 2px; }
+.text-accent { color: var(--bs-accent) !important; }
+.bg-light-section { background-color: #f0f4f7; }
+
+
+/* Custom Linear Gradient Classes for Stats */
+.gradient-primary { 
+    background: linear-gradient(135deg, var(--bs-primary) 0%, #00acc1 100%);
+    box-shadow: 0 4px 15px rgba(0, 188, 212, 0.3);
+}
+.gradient-success { 
+    background: linear-gradient(135deg, var(--bs-success) 0%, #43a047 100%);
+    box-shadow: 0 4px 15px rgba(76, 175, 80, 0.3);
+}
+.gradient-warning { 
+    background: linear-gradient(135deg, #ffc107 0%, var(--bs-warning) 100%); /* Adjusted warning to be light-on-dark */
+    color: var(--bs-dark);
+    box-shadow: 0 4px 15px rgba(255, 235, 59, 0.3);
+}
+.gradient-info { 
+    background: linear-gradient(135deg, var(--bs-info) 0%, #1e88e5 100%);
+    box-shadow: 0 4px 15px rgba(33, 150, 243, 0.3);
+}
+
+/* Hover Effects - Modern Lift */
+.hover-lift {
+    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+.hover-lift:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.15) !important;
+}
+
+.hover-lift-2 {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.hover-lift-2:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2) !important;
+}
+
+/* Process Section */
+.process-step {
+    position: relative;
+}
+
+.step-icon-bg {
+    transition: all 0.3s;
+}
+
+.step-connector {
+    position: absolute;
+    top: 50px;
+    left: calc(50% + 50px);
+    width: calc(100% - 100px);
+    height: 2px;
+    background-color: var(--bs-primary); 
+    z-index: 1;
+    opacity: 0.6;
+}
+
+/* Animations - Accent color shine */
+.animate-shine {
+  animation: shine 2s ease-in-out infinite;
+}
+
+@keyframes shine {
+  0%, 100% {
+    text-shadow: 0 0 5px rgba(255, 152, 0, 0.5), 0 0 10px rgba(255, 152, 0, 0.2);
+  }
+  50% {
+    text-shadow: 0 0 15px rgba(255, 152, 0, 0.8), 0 0 25px rgba(255, 152, 0, 0.4);
+  }
+}
+</style>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+    const counters = document.querySelectorAll('.counter');
+    const speed = 200; 
+
+    counters.forEach(counter => {
+        const updateCount = () => {
+            const target = +counter.getAttribute('data-target').replace(/[^0-9.]/g, '');
+            const count = +counter.innerText.replace(/[^0-9.]/g, '');
+            
+            const inc = target / speed;
+
+            if (count < target) {
+                let nextCount = count + inc;
+                
+                if (target < 100) { 
+                    counter.innerText = nextCount.toFixed(1) + counter.innerText.replace(/[0-9.]/g, '');
+                } else { 
+                    counter.innerText = Math.ceil(nextCount) + counter.innerText.replace(/[0-9.]/g, '');
+                }
+
+                setTimeout(updateCount, 1);
+            } else {
+                counter.innerText = counter.getAttribute('data-target');
+            }
+        };
+
+        const observer = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    updateCount();
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.5 }); 
+
+        observer.observe(counter);
+    });
+});
+</script>
+
+{% endblock %}

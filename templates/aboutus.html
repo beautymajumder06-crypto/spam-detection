@@ -1,0 +1,556 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<section class="about-section">
+    <!-- Hero Section -->
+    <div class="hero-gradient py-5">
+        <div class="container py-5">
+            <div class="text-center mb-4">
+                <div class="icon-wrapper mb-4">
+                    <i class="bi bi-shield-fill-check"></i>
+                </div>
+                <h1 class="display-3 fw-bold text-white mb-3 animate-fade-in">About Us</h1>
+                <p class="lead text-white-soft fs-4 mb-4 px-md-5 animate-fade-in-delay">
+                    Pioneering the future of intelligent email security through cutting-edge AI technology
+                </p>
+                <div class="d-flex justify-content-center gap-3 flex-wrap">
+                    <div class="stat-badge">
+                        <div class="stat-number">99.8%</div>
+                        <div class="stat-label">Accuracy Rate</div>
+                    </div>
+                    <div class="stat-badge">
+                        <div class="stat-number">5M+</div>
+                        <div class="stat-label">Threats Blocked</div>
+                    </div>
+                    <div class="stat-badge">
+                        <div class="stat-number">24/7</div>
+                        <div class="stat-label">Protection</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container py-5">
+        <!-- Story Section -->
+        <div class="row align-items-center mb-5 py-4">
+            <div class="col-lg-6 mb-4 mb-lg-0">
+                <div class="content-box">
+                    <!-- <span class="section-badge">Our Story</span> -->
+                    <h2 class="display-6 fw-bold text-navy mb-4">Transforming Digital Communication Security</h2>
+                    <p class="text-secondary fs-5 mb-4 lh-lg">
+                        In an era where cyber threats evolve by the minute, <span class="fw-bold text-primary">Spam Detector</span> was born from a simple yet powerful vision: to make digital communication safe, seamless, and trustworthy for everyone.
+                    </p>
+                    <p class="text-secondary fs-5 mb-4 lh-lg">
+                        Founded by a team of cybersecurity experts and AI researchers, we witnessed firsthand how sophisticated phishing attacks, malware distribution, and social engineering schemes were compromising businesses and individuals alike. Traditional spam filters were falling behind, unable to keep pace with increasingly clever threats.
+                    </p>
+                    <p class="text-secondary fs-5 lh-lg">
+                        We set out to change that. By combining advanced machine learning algorithms with behavioral analysis and real-time threat intelligence, we've created a solution that doesn't just react to spam—it <span class="fw-semibold text-primary">predicts and prevents it</span> before it reaches your inbox.
+                    </p>
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <div class="image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?w=800&h=600&fit=crop" 
+                         alt="Team collaboration" 
+                         class="img-fluid rounded-4 shadow-xl">
+                    <div class="floating-badge">
+                        <i class="bi bi-check-circle-fill text-success"></i>
+                        <span class="ms-2">Trusted by Thousands</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mission & Vision -->
+        <div class="mission-vision-section py-5 mb-5">
+            <div class="row g-4">
+                <div class="col-lg-6">
+                    <div class="mission-card h-100">
+                        <div class="card-icon-wrapper bg-primary-soft">
+                            <i class="bi bi-bullseye text-primary"></i>
+                        </div>
+                        <h3 class="fw-bold text-navy mb-3">Our Mission</h3>
+                        <p class="text-secondary fs-5 lh-lg mb-4">
+                            To empower individuals and organizations worldwide with intelligent, adaptive spam detection technology that operates invisibly yet powerfully—protecting what matters most while respecting privacy and user autonomy.
+                        </p>
+                        <ul class="mission-list">
+                            <li><i class="bi bi-check2-circle text-primary me-2"></i>Deliver unmatched accuracy in threat detection</li>
+                            <li><i class="bi bi-check2-circle text-primary me-2"></i>Maintain absolute data privacy standards</li>
+                            <li><i class="bi bi-check2-circle text-primary me-2"></i>Continuously innovate against emerging threats</li>
+                            <li><i class="bi bi-check2-circle text-primary me-2"></i>Make advanced security accessible to everyone</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="vision-card h-100">
+                        <div class="card-icon-wrapper bg-success-soft">
+                            <i class="bi bi-star text-success"></i>
+                        </div>
+                        <h3 class="fw-bold text-navy mb-3">Our Vision</h3>
+                        <p class="text-secondary fs-5 lh-lg mb-4">
+                            To establish the global standard for secure digital communication—a world where every email interaction is inherently trusted, every inbox is a safe space, and cyber threats are neutralized before they can cause harm.
+                        </p>
+                        <div class="vision-goals">
+                            <div class="goal-item">
+                                <span class="goal-icon">🛡️</span>
+                                <div>
+                                    <strong>Universal Protection</strong>
+                                    <p class="mb-0 small text-secondary">Making world-class security accessible across all platforms</p>
+                                </div>
+                            </div>
+                            <div class="goal-item">
+                                <span class="goal-icon">🔮</span>
+                                <div>
+                                    <strong>Predictive Defense</strong>
+                                    <p class="mb-0 small text-secondary">Anticipating threats before they materialize</p>
+                                </div>
+                            </div>
+                            <div class="goal-item">
+                                <span class="goal-icon">🌍</span>
+                                <div>
+                                    <strong>Global Impact</strong>
+                                    <p class="mb-0 small text-secondary">Protecting millions of users worldwide</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Core Technology -->
+        <div class="text-center mb-5 py-4">
+            <span class="section-badge">Our Technology</span>
+            <h2 class="display-6 fw-bold text-navy mb-3">Powered by Advanced AI</h2>
+            <p class="text-secondary fs-5 mb-5 px-md-5">
+                Our multi-layered defense system combines cutting-edge technologies to provide unparalleled protection
+            </p>
+            
+            <div class="row g-4 mb-5">
+                <div class="col-md-6 col-lg-3">
+                    <div class="tech-card">
+                        <div class="tech-icon">
+                            <i class="bi bi-brain"></i>
+                        </div>
+                        <h5 class="fw-bold mb-2">Deep Learning</h5>
+                        <p class="text-secondary small mb-0">Neural networks analyze message patterns, learning from millions of examples to identify sophisticated threats with exceptional accuracy.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="tech-card">
+                        <div class="tech-icon">
+                            <i class="bi bi-graph-up-arrow"></i>
+                        </div>
+                        <h5 class="fw-bold mb-2">Behavioral Analysis</h5>
+                        <p class="text-secondary small mb-0">We examine sender behavior, communication patterns, and anomalies to detect suspicious activity beyond content analysis alone.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="tech-card">
+                        <div class="tech-icon">
+                            <i class="bi bi-lightning-charge"></i>
+                        </div>
+                        <h5 class="fw-bold mb-2">Real-Time Processing</h5>
+                        <p class="text-secondary small mb-0">Instant threat assessment with sub-second processing ensures protection without delaying your communication flow.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="tech-card">
+                        <div class="tech-icon">
+                            <i class="bi bi-shield-lock"></i>
+                        </div>
+                        <h5 class="fw-bold mb-2">Privacy-First</h5>
+                        <p class="text-secondary small mb-0">End-to-end encryption and zero-knowledge architecture mean we protect your messages without ever reading them.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Feature Showcase -->
+        <div class="features-showcase py-5 mb-5">
+            <div class="row g-5">
+                <div class="col-lg-4">
+                    <div class="feature-highlight">
+                        <div class="feature-number">01</div>
+                        <div class="feature-icon-large">
+                            <i class="bi bi-robot"></i>
+                        </div>
+                        <h4 class="fw-bold mb-3">Intelligent Classification</h4>
+                        <p class="text-secondary mb-3">
+                            Our AI doesn't just flag spam—it understands context, intent, and urgency. It distinguishes between promotional emails you might want and dangerous phishing attempts with precision.
+                        </p>
+                        <ul class="feature-sub-list">
+                            <li>Content semantic analysis</li>
+                            <li>Sender reputation scoring</li>
+                            <li>Link safety verification</li>
+                            <li>Attachment malware scanning</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="feature-highlight">
+                        <div class="feature-number">02</div>
+                        <div class="feature-icon-large">
+                            <i class="bi bi-arrow-repeat"></i>
+                        </div>
+                        <h4 class="fw-bold mb-3">Adaptive Learning</h4>
+                        <p class="text-secondary mb-3">
+                            Cybercriminals constantly evolve their tactics. Our system learns continuously from global threat data, adapting to new attack patterns within minutes of their emergence.
+                        </p>
+                        <ul class="feature-sub-list">
+                            <li>Automatic model updates</li>
+                            <li>Zero-day threat detection</li>
+                            <li>Community threat sharing</li>
+                            <li>Personalized filtering rules</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="feature-highlight">
+                        <div class="feature-number">03</div>
+                        <div class="feature-icon-large">
+                            <i class="bi bi-eye-slash"></i>
+                        </div>
+                        <h4 class="fw-bold mb-3">Privacy Guaranteed</h4>
+                        <p class="text-secondary mb-3">
+                            Your data sovereignty is non-negotiable. We've architected our system to provide maximum protection while maintaining complete privacy—no data mining, no profiling.
+                        </p>
+                        <ul class="feature-sub-list">
+                            <li>Zero data retention policy</li>
+                            <li>On-device processing options</li>
+                            <li>GDPR & CCPA compliant</li>
+                            <li>Transparent operations</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Why Choose Us -->
+        <div class="why-choose-section py-5 mb-5">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?w=800&h=600&fit=crop&q=80" 
+                         alt="Security shield" 
+                         class="img-fluid rounded-4 shadow-xl">
+                </div>
+                <div class="col-lg-6">
+                    <!-- <span class="section-badge">Why Choose Us</span> -->
+                    <h2 class="display-6 fw-bold text-navy mb-4">The Spam Detector Advantage</h2>
+                    
+                    <div class="advantage-item">
+                        <div class="advantage-icon">
+                            <i class="bi bi-speedometer2"></i>
+                        </div>
+                        <div>
+                            <h5 class="fw-bold mb-2">Lightning-Fast Performance</h5>
+                            <p class="text-secondary mb-0">Process thousands of emails per second without adding latency to your workflow. Our optimized infrastructure ensures instant results.</p>
+                        </div>
+                    </div>
+
+                    <div class="advantage-item">
+                        <div class="advantage-icon">
+                            <i class="bi bi-pie-chart-fill"></i>
+                        </div>
+                        <div>
+                            <h5 class="fw-bold mb-2">Minimal False Positives</h5>
+                            <p class="text-secondary mb-0">Industry-leading accuracy means legitimate emails reach your inbox while threats are caught. No more missing important messages.</p>
+                        </div>
+                    </div>
+
+                    <div class="advantage-item">
+                        <div class="advantage-icon">
+                            <i class="bi bi-gear-wide-connected"></i>
+                        </div>
+                        <div>
+                            <h5 class="fw-bold mb-2">Seamless Integration</h5>
+                            <p class="text-secondary mb-0">Works with major email platforms and can be deployed in minutes. No complex setup or configuration required.</p>
+                        </div>
+                    </div>
+
+                    <div class="advantage-item">
+                        <div class="advantage-icon">
+                            <i class="bi bi-headset"></i>
+                        </div>
+                        <div>
+                            <h5 class="fw-bold mb-2">Expert Support</h5>
+                            <p class="text-secondary mb-0">Our dedicated security team is available 24/7 to assist with any questions or concerns. Your success is our priority.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Core Values -->
+        <div class="values-section py-5 mb-5">
+            <div class="text-center mb-5">
+                <!-- <span class="section-badge">Our Values</span> -->
+                <h2 class="display-6 fw-bold text-navy mb-3">What Drives Us Forward</h2>
+                <p class="text-secondary fs-5 px-md-5">
+                    These core principles guide every decision we make and every line of code we write
+                </p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="value-card">
+                        <div class="value-icon">🎯</div>
+                        <h4 class="fw-bold mb-3">Excellence</h4>
+                        <p class="text-secondary">We're committed to delivering the highest quality protection, constantly pushing the boundaries of what's possible in email security.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="value-card">
+                        <div class="value-icon">🤝</div>
+                        <h4 class="fw-bold mb-3">Trust</h4>
+                        <p class="text-secondary">Building and maintaining trust with our users is paramount. We're transparent about our methods and committed to data privacy.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="value-card">
+                        <div class="value-icon">💡</div>
+                        <h4 class="fw-bold mb-3">Innovation</h4>
+                        <p class="text-secondary">We continuously innovate to stay ahead of emerging threats, investing heavily in research and development.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="value-card">
+                        <div class="value-icon">🌟</div>
+                        <h4 class="fw-bold mb-3">User-Centric</h4>
+                        <p class="text-secondary">Every feature is designed with users in mind, ensuring powerful protection that's also simple and intuitive to use.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="value-card">
+                        <div class="value-icon">🔐</div>
+                        <h4 class="fw-bold mb-3">Security First</h4>
+                        <p class="text-secondary">Security isn't just what we do—it's who we are. Every team member is dedicated to protecting digital communication.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="value-card">
+                        <div class="value-icon">⚡</div>
+                        <h4 class="fw-bold mb-3">Agility</h4>
+                        <p class="text-secondary">In the fast-paced world of cybersecurity, we remain agile and responsive, adapting quickly to new challenges.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- CTA Section -->
+        <div class="cta-section">
+            <div class="cta-content">
+                <div class="row align-items-center">
+                    <div class="col-lg-8 mb-4 mb-lg-0">
+                        <h3 class="display-6 fw-bold text-white mb-3">Ready to Experience Unmatched Protection?</h3>
+                        <p class="text-white-soft fs-5 mb-0">
+                            Join thousands of users who trust Spam Detector to keep their inboxes safe and secure. Start protecting your communication today.
+                        </p>
+                    </div>
+                    <div class="col-lg-4 text-lg-end">
+                        <a href="{{ url_for('home') }}" class="btn btn-light btn-lg px-5 py-3 fw-bold shadow-lg">
+                            <i class="bi bi-rocket-takeoff-fill me-2"></i>Get Started Free
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<style>
+/* Global Styles */
+.about-section {
+    background: #ffffff;
+    overflow: hidden;
+    position: relative;
+    padding: 80px 0;
+}
+
+/* Hero Gradient */
+/* Hero Gradient with Background Image */
+/* Hero Section with Clear Background Image */
+.hero-gradient {
+  background: url('https://media.istockphoto.com/id/1223400979/photo/email-security.jpg?s=612x612&w=0&k=20&c=121tDZF1IB5rzKTJe7c3XiOUfA3qLAV6YB3N-dZUszs=')
+              center/cover no-repeat;
+  position: relative;
+  color: white;
+  text-align: center;
+  box-shadow: 0 12px 40px rgba(0,0,0,0.35);
+  padding: 120px 20px;
+  border-radius: 0.75rem;
+  overflow: hidden;
+}
+
+/* ✨ Subtle fade (darkens background slightly for text clarity) */
+.hero-gradient::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);  /* <-- increase/decrease opacity for more/less fade */
+  z-index: 0;
+}
+
+/* Keep text visible above overlay */
+.hero-gradient > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* Text clarity and slight glow */
+.hero-gradient h1 {
+  font-weight: 700;
+  text-shadow: 0 4px 10px rgba(0, 0, 0, 0.8);
+}
+
+.hero-gradient p {
+  font-size: 1.15rem;
+  font-weight: 500;
+  color: #f8f9fa;
+  text-shadow: 0 3px 6px rgba(0, 0, 0, 0.6);
+}
+
+
+
+
+/* Section Headers */
+/* .about-section h2 {
+    font-size: 2.5rem;
+    font-weight: 800;
+    background: linear-gradient(90deg, #002d72, #00aaff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 2rem;
+    text-transform: uppercase;
+    text-align: center;
+} */
+
+/* Subheadings */
+/* .about-section h3,
+.about-section h4 {
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: #003d99;
+    margin-bottom: 1rem;
+} */
+
+/* Card Styles */
+.mission-card,
+.vision-card,
+.value-card {
+    position: relative;
+    background: #ffffff;
+    border-radius: 1.25rem;
+    border: none;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+    overflow: hidden;
+
+    /* ✨ Added Padding Inside Cards */
+    padding: 2.5rem 2rem;
+}
+
+.mission-card:hover,
+.vision-card:hover,
+.value-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0, 64, 128, 0.15);
+}
+
+/* Gradient border edge */
+.mission-card::before,
+.vision-card::before,
+.value-card::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: 1.25rem;
+    padding: 2px;
+    background: linear-gradient(135deg, #002d72, #00aaff, #00bfa6);
+    -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+    pointer-events: none;
+}
+
+/* Card Titles */
+.card-title {
+    font-weight: 700;
+    color: #002d72;
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
+}
+
+/* Card Text */
+.card-text {
+    color: #333333;
+    line-height: 1.7;
+    font-size: 1.05rem;
+}
+
+/* Card Icons */
+.value-card .icon {
+    background: linear-gradient(135deg, #004aad, #00aaff);
+    color: #fff;
+    font-size: 2rem;
+    border-radius: 50%;
+    padding: 15px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    margin-bottom: 1rem;
+}
+
+.value-card:hover .icon {
+    transform: scale(1.1);
+    box-shadow: 0 0 25px rgba(0, 128, 255, 0.5);
+}
+
+/* Section Background Accent */
+.about-section::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(120deg, rgba(0, 45, 114, 0.03), rgba(0, 191, 166, 0.03));
+    pointer-events: none;
+}
+
+/* Responsive Design */
+@media (max-width: 992px) {
+    .about-section h2 {
+        font-size: 2.1rem;
+    }
+    .about-section h3,
+    .about-section h4 {
+        font-size: 1.5rem;
+    }
+
+    .mission-card,
+    .vision-card,
+    .value-card {
+        padding: 2rem 1.5rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .about-section h2 {
+        font-size: 1.8rem;
+    }
+    .about-section h3,
+    .about-section h4 {
+        font-size: 1.3rem;
+    }
+
+    .mission-card,
+    .vision-card,
+    .value-card {
+        padding: 1.75rem 1.25rem;
+    }
+}
+
+
+</style> 
+{%endblock%}

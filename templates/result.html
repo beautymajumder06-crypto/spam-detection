@@ -1,0 +1,76 @@
+{% extends 'base.html' %}
+{% block title %}Result | Spam Detector{% endblock %}
+
+{% block content %}
+<div class="container py-5">
+  <div class="text-center mb-5">
+    <h2 class="fw-bold text-primary">Spam Detection Result</h2>
+    <p class="text-muted">Here are the model-wise predictions and the final verdict</p>
+  </div>
+
+  <div class="card shadow-lg rounded-4 border-0 mx-auto" style="max-width: 700px;">
+    <div class="card-body p-5">
+      
+      <!-- Message Section -->
+      <h5 class="fw-semibold mb-3 text-secondary">Message:</h5>
+      <p class="border rounded-3 p-3 bg-light">{{ message }}</p>
+
+      <hr>
+
+      <!-- Model Predictions -->
+      <h5 class="fw-semibold mb-3 text-secondary">Model Predictions:</h5>
+      <ul class="list-group mb-4">
+        {% for model, prediction in result.items() %}
+        <li class="list-group-item d-flex justify-content-between align-items-center">
+          <span class="fw-semibold">{{ model }}</span>
+          <span class="badge {% if prediction == 'Spam' %}bg-danger{% else %}bg-success{% endif %} rounded-pill px-3 py-2">
+            {{ prediction }}
+          </span>
+        </li>
+        {% endfor %}
+      </ul>
+
+      <!-- Summary Section (fixed counting using filters) -->
+      {% set total_models = result|length %}
+      {% set spam_count = result.values() | select("equalto", "Spam") | list | length %}
+      {% if total_models > 0 %}
+        {% set percentage_spam = (spam_count / total_models) * 100 %}
+      {% else %}
+        {% set percentage_spam = 0 %}
+      {% endif %}
+      {% set final_result = 'Spam' if spam_count > (total_models / 2) else 'Not Spam' %}
+
+      <div class="mt-4 p-4 text-center rounded-4 {% if final_result == 'Spam' %}bg-danger{% else %}bg-success{% endif %} text-white shadow-sm">
+        <h4 class="fw-bold mb-2">Overall Verdict: {{ final_result }}</h4>
+        <p class="mb-0">
+          {{ spam_count }} out of {{ total_models }} models predicted this message as
+          <strong>{{ final_result }}</strong>
+          ({{ "%.1f"|format(percentage_spam) }}% Spam Confidence)
+        </p>
+      </div>
+
+      <!-- Back Button -->
+      <div class="text-center mt-5">
+        <a href="/form" class="btn btn-primary btn-lg rounded-pill px-4 shadow-sm">
+          <i class="bi bi-arrow-left-circle me-2"></i>Analyze Another Message
+        </a>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<style>
+.card {
+  transition: all 0.3s ease;
+}
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.1);
+}
+.list-group-item {
+  font-size: 1rem;
+}
+</style>
+
+{% endblock %}
